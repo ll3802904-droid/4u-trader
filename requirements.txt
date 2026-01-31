@@ -1,0 +1,8 @@
+streamlit
+ccxt
+pandas
+pandas-ta
+plotly
+openai
+httpx
+python-dotenv
